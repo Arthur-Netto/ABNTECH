@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABNTECH | Assistência Técnica em Manaus</title>
+
+    <meta name="description" content="Assistência técnica especializada em celulares em Manaus. Conserto rápido e garantia.">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- AOS ANIMAÇÕES CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ABNTECH</div>
+
+    <button class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="menu">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio" data-aos="fade-in">
+    <h1>Conserto rápido e garantia em Manaus</h1>
+
+    <p>Assistência técnica especializada em celulares com atendimento rápido e seguro.</p>
+
+    <a class="btn" href="https://wa.me/5592981772044" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento
+    </a>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+    <h2 class="section-title" data-aos="fade-up">Quem Somos</h2>
+
+    <div class="about" data-aos="fade-right">
+        A ABNTECH é especializada em manutenção de celulares e venda de acessórios em Manaus.
+    </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+    <h2 class="section-title" data-aos="fade-up">Serviços</h2>
+
+    <div class="cards">
+        <div class="card" data-aos="zoom-in">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Troca de Tela</h3>
+        </div>
+
+        <div class="card" data-aos="zoom-in">
+            <i class="fa-solid fa-battery-half"></i>
+            <h3>Bateria</h3>
+        </div>
+
+        <div class="card" data-aos="zoom-in">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Manutenção</h3>
+        </div>
+
+        <div class="card" data-aos="zoom-in">
+            <i class="fa-solid fa-soap"></i>
+            <h3>Limpeza</h3>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUTOS -->
+<section id="produtos">
+    <h2 class="section-title" data-aos="fade-up">Produtos</h2>
+
+    <div class="cards">
+        <div class="card" data-aos="fade-up">Capinhas</div>
+        <div class="card" data-aos="fade-up">Películas</div>
+        <div class="card" data-aos="fade-up">Carregadores</div>
+        <div class="card" data-aos="fade-up">Cabos</div>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+    <h2 class="section-title" data-aos="fade-up">Orçamento Rápido</h2>
+
+    <form id="formOrcamento" data-aos="fade-up">
+
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <input type="text" id="telefone" placeholder="Telefone">
+        <input type="text" id="aparelho" placeholder="Modelo do aparelho">
+        <textarea id="problema" placeholder="Qual o problema?"></textarea>
+
+        <button type="submit">Enviar para WhatsApp</button>
+
+    </form>
+</section>
+
+<footer>
+    <h3>ABNTECH</h3>
+    <p>Manaus - AM</p>
+    <p>(92) 98177-2044</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5592981772044" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- SEU JS -->
+<script src="script.js"></script>
+
+<script>
+AOS.init({
+    duration: 800,
+    once: true
+});
+</script>
+
+</body>
+</html>

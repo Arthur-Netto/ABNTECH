@@ -1,141 +1,333 @@
+
+Index · HTML
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>ABNTECH | Assistência Técnica em Manaus</title>
-
-    <meta name="description" content="Assistência técnica especializada em celulares em Manaus. Conserto rápido e garantia.">
-
-    <!-- GOOGLE FONT -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
+ 
+    <title>ABNTECH | Assistência Técnica de Celulares em Manaus</title>
+ 
+    <meta name="description" content="Assistência técnica especializada em celulares em Manaus. Diagnóstico rápido, conserto com garantia e peças de qualidade. Solicite seu orçamento pelo WhatsApp.">
+    <meta name="theme-color" content="#0B0E11">
+ 
+    <!-- Open Graph -->
+    <meta property="og:title" content="ABNTECH | Assistência Técnica de Celulares em Manaus">
+    <meta property="og:description" content="Diagnóstico rápido, conserto com garantia. Atendimento em Manaus - AM.">
+    <meta property="og:type" content="website">
+ 
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+ 
     <!-- ICONS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+ 
     <!-- AOS ANIMAÇÕES CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
+ 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-
+ 
 <body>
-
+ 
+<!-- progress / diagnostic bar -->
+<div class="scan-bar" id="scanBar" aria-hidden="true"></div>
+ 
 <header>
-    <div class="logo">ABNTECH</div>
-
-    <button class="menu-toggle" id="menuToggle">
+    <a href="#inicio" class="logo">
+        <span class="logo-mark">AB<span class="logo-dot">·</span>NT</span>
+        <span class="logo-sub">ASSISTÊNCIA TÉCNICA</span>
+    </a>
+ 
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
         <i class="fa-solid fa-bars"></i>
     </button>
-
+ 
     <nav id="menu">
         <a href="#inicio">Início</a>
         <a href="#sobre">Sobre</a>
         <a href="#servicos">Serviços</a>
         <a href="#produtos">Produtos</a>
+        <a href="#avaliacoes">Avaliações</a>
         <a href="#contato">Contato</a>
+        <a href="https://wa.me/5592981772044" target="_blank" rel="noopener" class="nav-cta">
+            <i class="fa-brands fa-whatsapp"></i> Orçamento
+        </a>
     </nav>
 </header>
-
+ 
 <!-- HERO -->
-<section class="hero" id="inicio" data-aos="fade-in">
-    <h1>Conserto rápido e garantia em Manaus</h1>
-
-    <p>Assistência técnica especializada em celulares com atendimento rápido e seguro.</p>
-
-    <a class="btn" href="https://wa.me/5592981772044" target="_blank">
-        <i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento
+<section class="hero" id="inicio">
+    <div class="hero-grid" aria-hidden="true"></div>
+ 
+    <div class="hero-content">
+        <p class="eyebrow" data-aos="fade-up">
+            <span class="status-dot status-dot--live"></span>
+            Diagnóstico gratuito · resposta em minutos
+        </p>
+ 
+        <h1 data-aos="fade-up" data-aos-delay="80">
+            Seu celular quebrou.<br>
+            <span class="hl">A gente conserta.</span>
+        </h1>
+ 
+        <p class="hero-lead" data-aos="fade-up" data-aos-delay="160">
+            Assistência técnica em Manaus com diagnóstico transparente, peças de qualidade
+            e garantia em todo serviço. Sem enrolação, sem letra pequena.
+        </p>
+ 
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="240">
+            <a class="btn btn--primary" href="https://wa.me/5592981772044" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento
+            </a>
+            <a class="btn btn--ghost" href="#servicos">
+                Ver serviços <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+ 
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="320">
+            <div class="stat">
+                <span class="stat-num" data-count="1200">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">aparelhos reparados</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="90">0</span><span class="stat-suffix">dias</span>
+                <span class="stat-label">de garantia</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num" data-count="24">0</span><span class="stat-suffix">h</span>
+                <span class="stat-label">tempo médio de entrega*</span>
+            </div>
+        </div>
+    </div>
+ 
+    <!-- diagnostic device mock -->
+    <div class="hero-device" data-aos="fade-left" data-aos-delay="200" aria-hidden="true">
+        <div class="device-frame">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+                <div class="screen-row">
+                    <span class="screen-label">DIAGNÓSTICO</span>
+                    <span class="screen-id">OS #0427</span>
+                </div>
+                <div class="check-line"><i class="fa-solid fa-check"></i> Tela &amp; touch</div>
+                <div class="check-line"><i class="fa-solid fa-check"></i> Bateria &amp; carga</div>
+                <div class="check-line"><i class="fa-solid fa-check"></i> Câmeras</div>
+                <div class="check-line check-line--active"><span class="spinner"></span> Placa lógica</div>
+                <div class="check-line check-line--pending"><i class="fa-regular fa-circle"></i> Áudio &amp; microfone</div>
+                <div class="screen-footer">
+                    <span class="screen-status">EM ANÁLISE</span>
+                    <span class="screen-bar"><span class="screen-bar-fill"></span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+    <a class="scroll-cue" href="#sobre" aria-label="Rolar para a próxima seção">
+        <span></span>
     </a>
 </section>
-
+ 
 <!-- SOBRE -->
 <section id="sobre">
-    <h2 class="section-title" data-aos="fade-up">Quem Somos</h2>
-
-    <div class="about" data-aos="fade-right">
-        A ABNTECH é especializada em manutenção de celulares e venda de acessórios em Manaus.
+    <div class="section-head" data-aos="fade-up">
+        <span class="eyebrow eyebrow--dark">Quem somos</span>
+        <h2 class="section-title">Técnica de verdade, sem mistério</h2>
+    </div>
+ 
+    <div class="about-wrap">
+        <div class="about" data-aos="fade-right">
+            <p>
+                A ABNTECH nasceu em Manaus para resolver um problema simples: assistência técnica
+                que explica o que está fazendo. Trabalhamos com diagnóstico aberto, peças
+                selecionadas e prazos que a gente realmente cumpre.
+            </p>
+            <p>
+                Atendemos desde a troca de tela até reparo de placa, sempre com garantia
+                registrada e acompanhamento do status do seu aparelho.
+            </p>
+        </div>
+ 
+        <div class="about-pillars" data-aos="fade-left">
+            <div class="pillar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <h3>Diagnóstico transparente</h3>
+                <p>Você sabe exatamente qual é o problema antes de autorizar o reparo.</p>
+            </div>
+            <div class="pillar">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Garantia real</h3>
+                <p>Todo serviço sai com garantia registrada em nota, sem complicação.</p>
+            </div>
+            <div class="pillar">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Prazo cumprido</h3>
+                <p>Você acompanha o andamento da OS do início ao fim.</p>
+            </div>
+        </div>
     </div>
 </section>
-
+ 
 <!-- SERVIÇOS -->
 <section id="servicos">
-    <h2 class="section-title" data-aos="fade-up">Serviços</h2>
-
-    <div class="cards">
-        <div class="card" data-aos="zoom-in">
-            <i class="fa-solid fa-mobile-screen"></i>
+    <div class="section-head" data-aos="fade-up">
+        <span class="eyebrow eyebrow--dark">O que reparamos</span>
+        <h2 class="section-title">Serviços</h2>
+    </div>
+ 
+    <div class="cards cards--services">
+        <div class="card service-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
             <h3>Troca de Tela</h3>
+            <p>Display original ou compatível, instalado e testado na sua frente.</p>
         </div>
-
-        <div class="card" data-aos="zoom-in">
-            <i class="fa-solid fa-battery-half"></i>
+ 
+        <div class="card service-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="card-icon"><i class="fa-solid fa-battery-half"></i></div>
             <h3>Bateria</h3>
+            <p>Troca de bateria com diagnóstico de saúde e teste de carga.</p>
         </div>
-
-        <div class="card" data-aos="zoom-in">
-            <i class="fa-solid fa-screwdriver-wrench"></i>
-            <h3>Manutenção</h3>
+ 
+        <div class="card service-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3>Manutenção de Placa</h3>
+            <p>Reparo em microsoldagem para curto, oxidação e queda d'água.</p>
         </div>
-
-        <div class="card" data-aos="zoom-in">
-            <i class="fa-solid fa-soap"></i>
-            <h3>Limpeza</h3>
+ 
+        <div class="card service-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="card-icon"><i class="fa-solid fa-soap"></i></div>
+            <h3>Limpeza Interna</h3>
+            <p>Remoção de poeira e oxidação para evitar superaquecimento.</p>
         </div>
     </div>
 </section>
-
+ 
 <!-- PRODUTOS -->
 <section id="produtos">
-    <h2 class="section-title" data-aos="fade-up">Produtos</h2>
-
-    <div class="cards">
-        <div class="card" data-aos="fade-up">Capinhas</div>
-        <div class="card" data-aos="fade-up">Películas</div>
-        <div class="card" data-aos="fade-up">Carregadores</div>
-        <div class="card" data-aos="fade-up">Cabos</div>
+    <div class="section-head" data-aos="fade-up">
+        <span class="eyebrow eyebrow--dark">Loja</span>
+        <h2 class="section-title">Produtos</h2>
+    </div>
+ 
+    <div class="cards cards--products">
+        <div class="card product-card" data-aos="zoom-in"><i class="fa-solid fa-mobile"></i><span>Capinhas</span></div>
+        <div class="card product-card" data-aos="zoom-in" data-aos-delay="60"><i class="fa-solid fa-layer-group"></i><span>Películas</span></div>
+        <div class="card product-card" data-aos="zoom-in" data-aos-delay="120"><i class="fa-solid fa-plug"></i><span>Carregadores</span></div>
+        <div class="card product-card" data-aos="zoom-in" data-aos-delay="180"><i class="fa-solid fa-ethernet"></i><span>Cabos</span></div>
     </div>
 </section>
-
+ 
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes">
+    <div class="section-head" data-aos="fade-up">
+        <span class="eyebrow eyebrow--dark">Quem já passou aqui</span>
+        <h2 class="section-title">Avaliações</h2>
+    </div>
+ 
+    <div class="testimonials">
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="0">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Levei meu celular com a tela quebrada e em menos de um dia já estava pronto. Explicaram tudo antes de fazer."</p>
+            <span class="testimonial-author">— Camila R., Adrianópolis</span>
+        </div>
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="100">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Bateria que não durava nem meio dia. Trocaram e ainda mostraram o teste de carga. Recomendo."</p>
+            <span class="testimonial-author">— Edmilson S., Cidade Nova</span>
+        </div>
+        <div class="testimonial" data-aos="fade-up" data-aos-delay="200">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Meu aparelho caiu na água e achei que tinha perdido tudo. Recuperaram os dados e o aparelho voltou a funcionar."</p>
+            <span class="testimonial-author">— Lorena M., Parque 10</span>
+        </div>
+    </div>
+</section>
+ 
 <!-- CONTATO -->
 <section id="contato">
-    <h2 class="section-title" data-aos="fade-up">Orçamento Rápido</h2>
-
-    <form id="formOrcamento" data-aos="fade-up">
-
-        <input type="text" id="nome" placeholder="Seu nome" required>
-        <input type="text" id="telefone" placeholder="Telefone">
-        <input type="text" id="aparelho" placeholder="Modelo do aparelho">
-        <textarea id="problema" placeholder="Qual o problema?"></textarea>
-
-        <button type="submit">Enviar para WhatsApp</button>
-
-    </form>
+    <div class="section-head" data-aos="fade-up">
+        <span class="eyebrow eyebrow--dark">Orçamento</span>
+        <h2 class="section-title">Abra sua Ordem de Serviço</h2>
+        <p class="section-sub">Preencha os dados abaixo e enviaremos direto para o nosso WhatsApp.</p>
+    </div>
+ 
+    <div class="os-ticket" data-aos="fade-up">
+        <div class="os-ticket-head">
+            <div>
+                <span class="os-label">ORDEM DE SERVIÇO</span>
+                <span class="os-number" id="osNumber">#0000</span>
+            </div>
+            <span class="os-date" id="osDate"></span>
+        </div>
+ 
+        <form id="formOrcamento" novalidate>
+            <div class="field">
+                <label for="nome">Seu nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: João Silva" required autocomplete="name">
+                <span class="field-error" id="erroNome">Informe seu nome.</span>
+            </div>
+ 
+            <div class="field">
+                <label for="telefone">Telefone / WhatsApp</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(92) 9XXXX-XXXX" required autocomplete="tel" inputmode="tel">
+                <span class="field-error" id="erroTelefone">Informe um telefone válido.</span>
+            </div>
+ 
+            <div class="field">
+                <label for="aparelho">Modelo do aparelho</label>
+                <input type="text" id="aparelho" name="aparelho" placeholder="Ex: iPhone 12, Galaxy A54..." required autocomplete="off">
+                <span class="field-error" id="erroAparelho">Informe o modelo do aparelho.</span>
+            </div>
+ 
+            <div class="field">
+                <label for="problema">Qual o problema?</label>
+                <textarea id="problema" name="problema" rows="3" placeholder="Descreva o que está acontecendo com o aparelho"></textarea>
+            </div>
+ 
+            <button type="submit" class="btn btn--primary btn--block">
+                <i class="fa-brands fa-whatsapp"></i> Enviar para WhatsApp
+            </button>
+            <p class="os-fineprint">* Tempo médio de entrega para reparos simples; placas e peças sob encomenda variam.</p>
+        </form>
+    </div>
 </section>
-
+ 
 <footer>
-    <h3>ABNTECH</h3>
-    <p>Manaus - AM</p>
-    <p>(92) 98177-2044</p>
+    <div class="footer-grid">
+        <div>
+            <span class="logo-mark logo-mark--footer">AB<span class="logo-dot">·</span>NT</span>
+            <p class="footer-tag">Assistência técnica de celulares em Manaus.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contato</h4>
+            <p><i class="fa-solid fa-location-dot"></i> Manaus - AM</p>
+            <p><i class="fa-solid fa-phone"></i> (92) 98177-2044</p>
+        </div>
+        <div class="footer-col">
+            <h4>Horário</h4>
+            <p>Seg a Sáb · 8h às 18h</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© <span id="year"></span> ABNTECH. Todos os direitos reservados.</span>
+    </div>
 </footer>
-
-<a class="whatsapp" href="https://wa.me/5592981772044" target="_blank">
+ 
+<a class="whatsapp" href="https://wa.me/5592981772044" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
 </a>
-
+ 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+ 
 <!-- AOS JS -->
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
+ 
 <!-- SEU JS -->
 <script src="script.js"></script>
-
-<script>
-AOS.init({
-    duration: 800,
-    once: true
-});
-</script>
-
+ 
 </body>
 </html>
+ 
